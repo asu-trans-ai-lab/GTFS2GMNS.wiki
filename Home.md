@@ -19,7 +19,7 @@ References - Information oriented
 
 Discussions - Understanding oriented
 *[[GTFS2GMNS tutorial]] 
-*[[Quality checking principles]] 
+[[Quality checking principles]] 
 
 *[[recent advances]] by
 * [[Slides ]] and [[]]]
